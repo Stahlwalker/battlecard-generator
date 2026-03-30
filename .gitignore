@@ -1,0 +1,9 @@
+baselines/
+output/
+company-profile.md
+.env
+.env.*
+*.pem
+*.key
+settings.json
+Battlecard Engine — Project Overview.md
